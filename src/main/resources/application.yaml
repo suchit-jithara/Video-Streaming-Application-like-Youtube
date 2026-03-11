@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  
+spring:
+  application:
+    name: Youtube
+
+  # Database connection settings
+  datasource:
+    url: jdbc:postgresql://localhost:5432/youtube
+    username: postgres
+    password: Suchit@312
+    driver-class-name: org.postgresql.Driver
+
+  # JPA and Hibernate properties
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true # Set to false for production to avoid excessive logging
+    hibernate.ddl-auto: update # Options: none, update, create, create-drop, validate
