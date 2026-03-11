@@ -1,0 +1,2 @@
+# Video Streaming Backend (Spring Boot)
+Developing a YouTube-like video streaming backend using Spring Boot with JWT authentication, video upload, comment system, and HTTP range-based video streaming. Implemented scalable architecture with modular layered design and optimized video delivery.
